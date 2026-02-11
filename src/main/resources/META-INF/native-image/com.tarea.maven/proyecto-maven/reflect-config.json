@@ -1,0 +1,7 @@
+[
+  {
+    "name": "com.tarea.maven.Greeting",
+    "allDeclaredConstructors": true,
+    "allDeclaredMethods": true
+  }
+]
